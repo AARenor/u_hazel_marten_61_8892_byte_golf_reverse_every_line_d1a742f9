@@ -1,2 +1,2 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
-readdirSync('/input').map((line) => writeFileSync('/output/'+line.replace(/in/,'out'),[...readFileSync('/input/'+line).toString()].reverse().join('').split('\n').reverse().join('\n').replace(/[^\n]$/,'$&\n')))
+readdirSync('/input').map((line) => writeFileSync('/output/'+line.replace(/in$/,'out'),[...readFileSync('/input/'+line).toString()].reverse().join('').split('\n').reverse().join('\n').replace(/[^\n]$/,'$&\n')))
